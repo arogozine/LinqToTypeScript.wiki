@@ -1,4 +1,4 @@
-# Using LinqToTypeScript with Node
+# Using LINQ To Typescript with Node
 
 ## Setting Up
 Ensure that you're using Current or LTS version of [Node](https://nodejs.org/)
@@ -30,12 +30,12 @@ Ensure that you have TypeScript installed `npm install typescript -g`
 Run `tsc --init` to create the `tsconfig.json` file
 
 *Configuring tsconfig.json*
-- Update the TypeScript configuration file to target `es2017`.
-- Add the `es2017`, `esnext.asynciterable`, and `dom` libs.
+- Update the Typescript configuration file to target `es2017`. Node supports ES2017.
+- Add the `ES2017`, `esnext.asynciterable`, and `dom` library files to be included for compilation. ("lib" element)
 - Uncomment the `"importHelpers": true` line
 
 Add `index.ts` file with the following,
-```TypeScript
+```Typescript
 import { range } from "linq-to-typescript"
 
 const primeNumbers = range(2, 10000)
@@ -55,6 +55,6 @@ asyncIterable()
 console.log(primeNumbers)
 ```
 
-Run `tsc` to compile the `index.js`
+Run `tsc` to compile the `index.ts` to `index.js`
 
 Run `node index.js`
