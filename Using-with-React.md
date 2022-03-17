@@ -1,5 +1,5 @@
-Using LinqToTypeScript with REACT,
+Using LinqToTypeScript with React,
 
-* Create React App - `npx create-react-app my-app --typescript`
-* Add package - `npm i linq-to-typescript`
-* Import and use - `import {  } from 'linq-to-typescript'`
+- Use CRA or another React framework
+- Add package - `npm i linq-to-typescript`
+- Import and use - `import {  } from 'linq-to-typescript'`
